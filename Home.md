@@ -1,8 +1,6 @@
 ## Tools
 
-### Outside RegEx
-
-### Other verifiers (uses code)
+### Other RegEx
 
 * [gajus/postwoman](https://github.com/gajus/postwoman) Extract, validate and normalise UK postcodes. 
 
