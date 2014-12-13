@@ -10,4 +10,4 @@
 * [gethifi/regex](http://www.gethifi.com/tools/regex) - Learn, practice, and compose regular expressions
 * [RegExr](http://regexr.com/) - learn, build, test, & bookmark Regular Expressions 
 * [Regulex](http://jex.im/regulex/) - JavaScript Regular Expression Visualizer in a rails graph
-
+* [PHP Live Regex](http://www.phpliveregex.com/) - test, build and bookmark regex in PHP
