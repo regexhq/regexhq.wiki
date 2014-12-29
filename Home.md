@@ -4,6 +4,7 @@
 * [nghuuphuoc/bootstrapvalidator](https://github.com/nghuuphuoc/bootstrapvalidator/tree/master/src/js/validator) jQuery plugin to validate form fields (soon using more than Bootstrap)
 * [mailcheck/mailcheck](https://github.com/mailcheck/mailcheck) Reduce user-misspelled email addresses in your forms.
 * [gajus/postwoman](https://github.com/gajus/postwoman) Extract, validate and normalise UK postcodes.
+* [addyosmani/regex-mobile-viewport](https://github.com/addyosmani/regex-mobile-viewport) Check HTML has a valid mobile-friendly viewport meta tag
 * [chriso/validator.js](https://github.com/chriso/validator.js/blob/master/validator.js) "String validation and sanitization", focused on user-input
 
 
