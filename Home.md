@@ -18,3 +18,4 @@ Some useful tools that are unrelated to this org.
 * [Regulex](http://jex.im/regulex/) - JavaScript Regular Expression Visualizer in a rails graph
 * [PHP Live Regex](http://www.phpliveregex.com/) - Test, build & bookmark regex in PHP
 * [regex101](https://regex101.com/) - Online regex tester, debugger & bookmark: JS, Python, PHP, PCRE
+* [debuggex](https://www.debuggex.com/) - Visual regex tester, JS, Python and PCRE
