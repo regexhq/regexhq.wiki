@@ -1,6 +1,6 @@
 ## Tools
 
-Here are some useful tools that are unrelated to this org.
+Some useful tools that are unrelated to this org.
 
 ### RegEx Validators
 
