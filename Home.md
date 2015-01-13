@@ -1,6 +1,9 @@
 ## Tools
 
-### Other RegEx Validators
+Here are some useful tools that are unrelated to this org.
+
+### RegEx Validators
+
 * [nghuuphuoc/bootstrapvalidator](https://github.com/nghuuphuoc/bootstrapvalidator/tree/master/src/js/validator) jQuery plugin to validate form fields (soon using more than Bootstrap)
 * [mailcheck/mailcheck](https://github.com/mailcheck/mailcheck) Reduce user-misspelled email addresses in your forms.
 * [gajus/postwoman](https://github.com/gajus/postwoman) Extract, validate and normalise UK postcodes.
@@ -8,7 +11,8 @@
 * [chriso/validator.js](https://github.com/chriso/validator.js/blob/master/validator.js) "String validation and sanitization", focused on user-input
 
 
-### Online
+### Not hosted on GitHub
+
 * [gethifi/regex](http://www.gethifi.com/tools/regex) - Learn, practice, and compose regular expressions
 * [RegExr](http://regexr.com/) - Learn, build, test & bookmark Regular Expressions 
 * [Regulex](http://jex.im/regulex/) - JavaScript Regular Expression Visualizer in a rails graph
