@@ -20,3 +20,4 @@ Some useful tools that are unrelated to this org.
 * [regex101](https://regex101.com/) - Online regex tester, debugger & bookmark: JS, Python, PHP, PCRE
 * [debuggex](https://www.debuggex.com/) - Visual regex tester, JS, Python and PCRE
 * [RegExpER](http://regexper.com/) - Display regular expression ([github](https://github.com/javallone/regexper-static))
+* [rubular](http://www.rubular.com/) - A Ruby regular expression editor online.
