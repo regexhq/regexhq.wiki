@@ -12,7 +12,7 @@ Some useful tools that are unrelated to this org.
 
 
 ### Not hosted on GitHub
-
+* [regexly](https://regexly.chipto.io/) - Regex WYSIWYG tool. A good alternative to regex101.
 * [gethifi/regex](http://www.gethifi.com/tools/regex) - Learn, practice, and compose regular expressions
 * [RegExr](http://regexr.com/) - Learn, build, test & bookmark Regular Expressions 
 * [Regulex](http://jex.im/regulex/) - JavaScript Regular Expression Visualizer in a rails graph
